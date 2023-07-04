@@ -1,4 +1,8 @@
-The objective of this work is to produce data visualisation using Power BI tool. The data used in this project is the [Data Science Salaries 2023](https://www.kaggle.com/datasets/arnabchaki/data-science-salaries-2023) dataset from Kaggle.
+## Introduction
+Data visualisation is a critical part of Data Science which enables us to identify high performace areas, problem statements, ambiguities and recommendations. The objective of this work is to produce data visualisation using Power BI tool. 
+
+## Dataset
+The data used in this project is the [Data Science Salaries 2023](https://www.kaggle.com/datasets/arnabchaki/data-science-salaries-2023) dataset from Kaggle.
 
 The dataset contains 3k+ records with below fields;
 1. work_year: The year the salary was paid.
@@ -13,7 +17,7 @@ The dataset contains 3k+ records with below fields;
 1. company_location: The country of the employer's main office or contracting branch
 1. company_size: The median number of people that worked for the company during the year
 
-### Data Loading & Transformation
+## Data Loading & Transformation
 Using 'Get Data' function in Power BI, we imported the .csv file which is the dataset and go into the Power Query Editor (via 'Tranform Data') for cleaning and processing the data. 
 While analysing the raw data, we observed that,
 * There are no duplicate records in the dataset
@@ -52,7 +56,7 @@ Although, there were few observations which seemed different,
 * Companies with medium size population pay more than large sized companies
 * Employees working full time either from office or remote location earn significantly more than people working in hybrid mode
 
-[![](https://github.com/vijayabhaarathy/P1_Salaries_DataVisualisation/blob/main/P1_Salaries.pdf)]
+![](https://github.com/vijayabhaarathy/P1_Salaries_DataVisualisation/blob/main/Pg1_AverageSalary.png)
 
 ### Growth of DS Engineers
 We have tried to identify the growth rate in the numnber of Data Science professionals since 2020 using bar and line graphs.
@@ -71,7 +75,7 @@ While most of the patterns that have emerged align with the industry trends, it 
 
 ![](https://github.com/vijayabhaarathy/P1_Salaries_DataVisualisation/blob/main/Pg3_Disparity.png)
 
-Conclusion:
+## Conclusion
 We find that Power BI is an efficient tool for data cleaning, processing and visualisation.
 
 Based on the data presented, we can infer that,
