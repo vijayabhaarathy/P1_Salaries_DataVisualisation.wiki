@@ -52,7 +52,7 @@ Although, there were few observations which seemed different,
 * Companies with medium size population pay more than large sized companies
 * Employees working full time either from office or remote location earn significantly more than people working in hybrid mode
 
-![](D:\DSE\DS Projects\P1_Salaries)
+[![](https://github.com/vijayabhaarathy/P1_Salaries_DataVisualisation/blob/main/P1_Salaries.pdf)]
 
 ### Growth of DS Engineers
 We have tried to identify the growth rate in the numnber of Data Science professionals since 2020 using bar and line graphs.
@@ -60,12 +60,16 @@ We have tried to identify the growth rate in the numnber of Data Science profess
 * It is observed that the average salary of data science professionals is also significantly increasing year on year 
 * It is noted that more people move into data science roles across all countries as the time progresses
 
+![](https://github.com/vijayabhaarathy/P1_Salaries_DataVisualisation/blob/main/Pg2_Growth.png)
+
 ### Disparity in Salary
 The idea is to present an interactive dashboard, where we will be able to see the difference in salaries for individual job roles across location, work type, employment type. For this, we have used 'Slicer' in Power BI, which acts as a filter for all the presentations in the page.
 
 While most of the patterns that have emerged align with the industry trends, it is important to note few disparities have been identified.
 * Average salary of any job title is different for different country and if the employee works from onshore or offshore
 * Except for the role of 'Director' there is a significant difference in the salary paid between onshore and offshore employees
+
+![](https://github.com/vijayabhaarathy/P1_Salaries_DataVisualisation/blob/main/Pg3_Disparity.png)
 
 Conclusion:
 We find that Power BI is an efficient tool for data cleaning, processing and visualisation.
