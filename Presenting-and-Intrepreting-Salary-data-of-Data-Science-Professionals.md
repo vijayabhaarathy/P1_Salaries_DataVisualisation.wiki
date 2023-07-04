@@ -31,7 +31,7 @@ However, on further analysis, we see that most of the values are present in thei
 
 It is also observed that the value of 'US' in 'country' field is an outlier in this dataset but cannot be overlooked as it holds the major share of the data.
 
-## Data Analysis
+## Data Analysis, Visualisation & Interpretation
 ### Average Salary
 Given that the primary subject of the dataset is the salaries of data science professionals, we aimed to identify patterns in the lines of,
 * Salary based on different job title
@@ -52,6 +52,8 @@ Although, there were few observations which seemed different,
 * Companies with medium size population pay more than large sized companies
 * Employees working full time either from office or remote location earn significantly more than people working in hybrid mode
 
+![](D:\DSE\DS Projects\P1_Salaries)
+
 ### Growth of DS Engineers
 We have tried to identify the growth rate in the numnber of Data Science professionals since 2020 using bar and line graphs.
 * The number of people moving in to Data Science roles is increasing significantly and has steeped from 2021 to 2022 
@@ -64,5 +66,14 @@ The idea is to present an interactive dashboard, where we will be able to see th
 While most of the patterns that have emerged align with the industry trends, it is important to note few disparities have been identified.
 * Average salary of any job title is different for different country and if the employee works from onshore or offshore
 * Except for the role of 'Director' there is a significant difference in the salary paid between onshore and offshore employees
+
+Conclusion:
+We find that Power BI is an efficient tool for data cleaning, processing and visualisation.
+
+Based on the data presented, we can infer that,
+* Data Science is a hot skill 
+* There is an increasing number of positions and roles in the Data Science field
+* Salary of Data Science professionals is increasing year on year
+* There is disparity in the salary paid based on work location & work type
 
 
