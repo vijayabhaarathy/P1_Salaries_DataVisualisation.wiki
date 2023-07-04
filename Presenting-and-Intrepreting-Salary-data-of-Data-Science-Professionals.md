@@ -29,7 +29,10 @@ However, on further analysis, we see that most of the values are present in thei
 * A new field 'Work Location' with values ['onshore', 'offfshore'] was introduced and it was derived from fields 'company_location' & 'employee_residence'
 * A new field 'Job Group' derived from 'job_title' was introduced 
 
-### Data Analysis
+It is also observed that the value of 'US' in 'country' field is an outlier in this dataset but cannot be overlooked as it holds the major share of the data.
+
+## Data Analysis
+### Average Salary
 Given that the primary subject of the dataset is the salaries of data science professionals, we aimed to identify patterns in the lines of,
 * Salary based on different job title
 * Salary based on employment type
@@ -38,7 +41,28 @@ Given that the primary subject of the dataset is the salaries of data science pr
 * Salary based on work location
 * Salary based on work type
 
+For all these visualisation, we have used bar graphs and have placed them in the page 'Average Salary' of the report.
 
+While most of the patterns observed are as expected like,
+* Senior designations receive higher salaries
+* Full time employees earn more than the other types of employments
+* Onshore employees are paid significantly higher than their offshore counterparts
 
+Although, there were few observations which seemed different,
+* Companies with medium size population pay more than large sized companies
+* Employees working full time either from office or remote location earn significantly more than people working in hybrid mode
+
+### Growth of DS Engineers
+We have tried to identify the growth rate in the numnber of Data Science professionals since 2020 using bar and line graphs.
+* The number of people moving in to Data Science roles is increasing significantly and has steeped from 2021 to 2022 
+* It is observed that the average salary of data science professionals is also significantly increasing year on year 
+* It is noted that more people move into data science roles across all countries as the time progresses
+
+### Disparity in Salary
+The idea is to present an interactive dashboard, where we will be able to see the difference in salaries for individual job roles across location, work type, employment type. For this, we have used 'Slicer' in Power BI, which acts as a filter for all the presentations in the page.
+
+While most of the patterns that have emerged align with the industry trends, it is important to note few disparities have been identified.
+* Average salary of any job title is different for different country and if the employee works from onshore or offshore
+* Except for the role of 'Director' there is a significant difference in the salary paid between onshore and offshore employees
 
 
