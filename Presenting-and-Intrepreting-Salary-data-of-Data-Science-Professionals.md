@@ -1,6 +1,4 @@
-Dataset used for this project is the [Data Science Salaries 2023](https://www.kaggle.com/datasets/arnabchaki/data-science-salaries-2023) dataset from Kaggle.
-
-In this work, we have used Power BI to clean, process and visualise the data.
+The objective of this work is to produce data visualisation using Power BI tool. The data used in this project is the [Data Science Salaries 2023](https://www.kaggle.com/datasets/arnabchaki/data-science-salaries-2023) dataset from Kaggle.
 
 The dataset contains 3k+ records with below fields;
 1. work_year: The year the salary was paid.
@@ -14,4 +12,33 @@ The dataset contains 3k+ records with below fields;
 1. remote_ratio: The overall amount of work done remotely
 1. company_location: The country of the employer's main office or contracting branch
 1. company_size: The median number of people that worked for the company during the year
+
+### Data Loading & Transformation
+Using 'Get Data' function in Power BI, we imported the .csv file which is the dataset and go into the Power Query Editor (via 'Tranform Data') for cleaning and processing the data. 
+While analysing the raw data, we observed that,
+* There are no duplicate records in the dataset
+* There are no empty/null records in the dataset
+* 'Salary' field was removed as it was present in different currency values which would not be useful; instead, we have 'salary in USD' field, that can be used
+
+So, in general, the dataset is clean in terms of completeness.
+
+However, on further analysis, we see that most of the values are present in their abbreviated form, which if presented as such in dashboard/reports might be ambigous. Hence, we modified such values.
+* remote_ratio: Modified the values as [0 -> Office; 50 -> Hybrid; 100 -> Remote]
+* employment_type: Modified the values as [CT -> Contract; FT -> Full Time; FL -> Freelance; PT -> Part Time]
+* company_size: Modified the values as [L -> Large; M -> Medium; S -> Small]
+* A new field 'Work Location' with values ['onshore', 'offfshore'] was introduced and it was derived from fields 'company_location' & 'employee_residence'
+* A new field 'Job Group' derived from 'job_title' was introduced 
+
+### Data Analysis
+Given that the primary subject of the dataset is the salaries of data science professionals, we aimed to identify patterns in the lines of,
+* Salary based on different job title
+* Salary based on employment type
+* Salary based on company's primary location
+* Salary based on size of the company 
+* Salary based on work location
+* Salary based on work type
+
+
+
+
 
